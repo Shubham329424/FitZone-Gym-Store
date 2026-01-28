@@ -3330,3 +3330,105 @@ input.num-product::-webkit-inner-spin-button {
   }
 
 }
+
+/* ===== Fix product image size ===== */
+.block2-pic img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* ===============================
+   GYM THEME COLOR OVERRIDES
+   =============================== */
+
+:root {
+    --gym-primary: #0d6efd;   /* Blue accent */
+    --gym-dark: #111111;      /* Dark background */
+}
+
+/* Top bar */
+.top-bar {
+    background-color: var(--gym-dark);
+}
+
+/* Header menu links */
+.main-menu > li > a {
+    color: #111;
+    font-weight: 600;
+}
+
+.main-menu > li > a:hover {
+    color: var(--gym-primary);
+}
+
+/* Active menu */
+.active-menu > a {
+    color: var(--gym-primary) !important;
+}
+
+/* Buttons */
+.bg1 {
+    background-color: var(--gym-primary) !important;
+}
+
+.hov-btn1:hover {
+    background-color: #084298 !important;
+}
+
+/* Shop Now button text */
+.stext-101 {
+    font-weight: 600;
+}
+
+.stext-105.cl3 {
+    color: var(--gym-primary) !important;
+}
+
+
+/* Footer */
+footer {
+    background-color: var(--gym-dark);
+}
+
+/* Footer headings */
+footer h4 {
+    color: #ffffff;
+}
+
+/* Footer text */
+footer p,
+footer a {
+    color: #cccccc;
+}
+
+footer a:hover {
+    color: var(--gym-primary);
+}
+
+/* Final: make all prices black */
+.stext-105,
+.mtext-106 {
+    color: #000000 !important;
+    font-weight: 600;
+}
+/* ===============================
+   FORCE ALL PRICES TO BLACK
+   =============================== */
+
+/* Product listing prices */
+.block2 .stext-105,
+.block2 .stext-105.cl3 {
+    color: #000000 !important;
+}
+
+/* Product detail / modal price */
+.wrap-modal1 .mtext-106,
+.mtext-106.cl2 {
+    color: #000000 !important;
+}
+
+
+
+
+
